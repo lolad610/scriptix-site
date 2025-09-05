@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Scriptix — Your Roblox scripting & UI assistant. Generate Lua, design UI, debug scripts.">
+  <title>Scriptix — Roblox AI Helper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Scriptix</h1>
+    <p class="tagline">Your Roblox scripting and UI assistant — fast, smart, pro-ready.</p>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h2>Try a sample request</h2>
+      <textarea id="input" placeholder="Type something like: 'Make an admin kick command in Lua with comments'"></textarea>
+      <div class="controls">
+        <button id="generate">Generate (placeholder)</button>
+        <button id="copy">Copy Output</button>
+      </div>
+      <pre id="output">AI output will appear here after you connect a backend.</pre>
+    </section>
+
+    <section class="panel small">
+      <h3>Notes</h3>
+      <ul>
+        <li>Site is static now. Later we will add a secure backend to call the AI.</li>
+        <li>Do NOT put your API key in client-side JS — I will show secure backend steps later.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>Built by Shrinivas · Scriptix</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
